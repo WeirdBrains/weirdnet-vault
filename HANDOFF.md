@@ -2,6 +2,13 @@
 
 Running notes for [weirdnet-vault](https://github.com/WeirdBrains/weirdnet-vault), newest first.
 
+## 2026-12-14: v0.2.0 released
+
+- What changed: released v0.2.0 with the release tool from [b0dc4d1](https://github.com/WeirdBrains/weirdnet-vault/commit/b0dc4d1ba3f203242624ba970e5943d37189d3d3): release commit [0d5a2a1](https://github.com/WeirdBrains/weirdnet-vault/commit/0d5a2a1c6f78d6c3c8958789504a91e39fd0354e), tag [v0.2.0](https://github.com/WeirdBrains/weirdnet-vault/releases/tag/v0.2.0), on [crates.io](https://crates.io/crates/weirdnet-vault/0.2.0) and [docs.rs](https://docs.rs/weirdnet-vault/0.2.0).
+- Checks run: the release tool checks before the commit; CI on the release commit passed (CI run 49378344677).
+- Not tested: live networks and devices.
+- What's left and next: nothing for this release; the Weirdnet site lists v0.2.0.
+
 ## 2026-12-14: weirdnet-net 0.9 (release 0.2.0)
 
 - What changed: weirdnet-storage 0.1.1 → 0.2.0 and weirdnet-sync 0.8 → 0.9.0 (optional); no code changes were needed. Commit: the one that adds this entry.
