@@ -6,6 +6,10 @@ All notable changes to this crate are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- Moves to weirdnet-storage 0.2 and (feature `sync`) weirdnet-sync 0.9, the releases on weirdnet-net 0.9; code that also uses those crates needs the new versions as well.
+
 ## [0.1.0] - 2026-11-25
 
 ### Added

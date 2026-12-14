@@ -2,6 +2,13 @@
 
 Running notes for [weirdnet-vault](https://github.com/WeirdBrains/weirdnet-vault), newest first.
 
+## 2026-12-14: weirdnet-net 0.9 (release 0.2.0)
+
+- What changed: weirdnet-storage 0.1.1 → 0.2.0 and weirdnet-sync 0.8 → 0.9.0 (optional); no code changes were needed. Commit: the one that adds this entry.
+- Checks run: `cargo fmt --check`, `cargo clippy --locked --all-targets --all-features -- -D warnings`, `cargo test --locked --all-features` and `cargo test --locked`, against the published weirdnet-net 0.9 crates.
+- Not tested: live networks and devices.
+- What's left and next: release v0.2.0 with the release tool from this commit once CI is green, then update the version on the Weirdnet site.
+
 ## 2026-11-25: released v0.1.0
 
 - What changed: the first release, cut with `scripts/weirdnet_release.py cut --minor` from
